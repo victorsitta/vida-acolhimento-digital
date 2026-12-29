@@ -101,4 +101,4 @@ O [guia de instalação](docs/wiki/Instalacao-e-deploy.md) explica o primeiro ad
 
 ## Créditos
 
-Projeto desenvolvido voluntariamente pela turma 841 do curso em enfermagem da EEEM Cônego João Batista Sorg, de Carazinho/RS, e demais voluntários, em 2026.
+Desenvolvido voluntariamente por [João Victor Sitta](https://github.com/victorsitta), em 2026. As ideias e as necessidades vieram da turma 841 do curso em enfermagem da EEEM Cônego João Batista Sorg, de Carazinho/RS.

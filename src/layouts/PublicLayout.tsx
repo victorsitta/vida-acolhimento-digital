@@ -282,7 +282,7 @@ export function PublicLayout({ children }: { children: ReactNode }) {
                 por pessoas que se importam.
               </p>
               <p className="text-xs text-muted-foreground/60 leading-relaxed">
-                Projeto desenvolvido voluntariamente pela turma 841 do curso em enfermagem da EEEM Cônego João Batista Sorg - Carazinho/RS e demais voluntários 2026
+                Desenvolvido voluntariamente por João Victor Sitta, com ideias e necessidades trazidas pela turma 841 do curso em enfermagem da EEEM Cônego João Batista Sorg - Carazinho/RS. 2026
               </p>
             </div>
             <p className="text-xs text-muted-foreground/50">
