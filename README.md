@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="public/icons/icon-192.png" alt="Logo do VIDA+" width="96">
-
 # VIDA+
 
 **Acolhimento e escuta emocional, com cuidado, anonimato e segurança.**
